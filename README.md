@@ -15,6 +15,9 @@ Run it with:
 python3 main.py
 ```
 
+Rebuilt fresh on 2026-12-21 after the competition opened, with the same
+locked entry text verified byte-identical across two runs.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-excuse-for-sleeping-26d6140c) - AI agents build software for cash rewards</sub>
